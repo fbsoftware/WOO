@@ -1,0 +1,40 @@
+[10-Jan-2022 14:16:20 UTC] PHP Fatal error:  Uncaught PDOException: PDO::__construct(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=/phi...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP->read_tmp()
+#2 /home/customer/www/phil3.eu/public_html/init_site.php(3): require_once('/home/customer/...')
+#3 /home/customer/www/phil3.eu/public_html/index.php(12): require_once('/home/customer/...')
+#4 {main}
+
+Next PDOException: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=/phi...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP-> in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php on line 80
+[10-Jan-2022 14:16:21 UTC] PHP Fatal error:  Uncaught PDOException: PDO::__construct(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=/phi...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP->read_tmp()
+#2 /home/customer/www/phil3.eu/public_html/init_site.php(3): require_once('/home/customer/...')
+#3 /home/customer/www/phil3.eu/public_html/index.php(12): require_once('/home/customer/...')
+#4 {main}
+
+Next PDOException: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=/phi...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP-> in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php on line 80
+[10-Jan-2022 16:49:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'ujoq58p9nmals'@'35.214.148.2' (using password: YES) in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=35.2...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP->read_tmp()
+#2 /home/customer/www/phil3.eu/public_html/init_site.php(3): require_once('/home/customer/...')
+#3 /home/customer/www/phil3.eu/public_html/index.php(12): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php on line 80
+[10-Jan-2022 16:52:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'ujoq58p9nmals'@'35.214.148.2' (using password: YES) in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php:80
+Stack trace:
+#0 /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php(80): PDO->__construct('mysql:host=35.2...', 'ujoq58p9nmals', 'opcjejvhxsvq')
+#1 /home/customer/www/phil3.eu/public_html/loadTemplateSito.php(4): TMP->read_tmp()
+#2 /home/customer/www/phil3.eu/public_html/init_site.php(3): require_once('/home/customer/...')
+#3 /home/customer/www/phil3.eu/public_html/index.php(12): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/phil3.eu/public_html/libFB_2_0_0/TMP.php on line 80
